@@ -46,7 +46,7 @@ See the [changelog](https://github.com/Nightwalker559/SlotPort/blob/main/CHANGEL
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue on GitHub](https://github.com/Nightwalker559/SlotPort/issues). `/sp debug` output helps a lot for bar and slot problems.
+Found a bug or have an idea? [Open an issue on GitHub](https://github.com/Nightwalker559/SlotPort/issues). For bar and slot problems, include the `/sp debug` output.
 
 ## License
 
